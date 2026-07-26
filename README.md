@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Lasya Reddy Gajjala 👋
 
-<!--
-**lasyareddygajjala/lasyareddygajjala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
 
-Here are some ideas to get you started:
+- 🎓 B.Tech Student
+- 💻 Aspiring Software Engineer
+- 🌱 Currently learning Python, Flask, Machine Learning, and AI
+- 🚀 Passionate about building real-world software projects
+- 🎯 Goal: Become a Software Engineer at a leading tech company
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+- Python
+- Flask
+- TensorFlow
+- Machine Learning
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+
+---
+
+## 🚀 Featured Projects
+
+### 🌾 AgroGuard
+AI-powered crop pest detection web application using Flask and TensorFlow.
+
+### 🌱 Agrilava
+An agriculture-focused software project currently under development.
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/lasya-reddy-gajjala/
+
+---
+
+⭐ Thanks for visiting my profile!
